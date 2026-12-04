@@ -1,0 +1,18 @@
+{
+  "name": "discord-verify-bot",
+  "version": "1.0.0",
+  "description": "Advanced Discord Verification Bot with AI profile scanning",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "@napi-rs/canvas": "^1.0.9",
+    "axios": "^1.7.2",
+    "pg": "^8.12.0",
+    "node-cron": "^3.0.3"
+  }
+}
